@@ -1,252 +1,107 @@
-<!-- =========================================================
-                       SHRUTHI INTI
-            Professional Lavender GitHub Profile
-========================================================= -->
-
 <div align="center">
 
-<img src="./shruthi-banner.jpeg" width="100%" alt="Shruthi Inti Banner"/>
+<img src="./shruthi-banner.jpeg" width="100%" alt="Shruthi Inti, Electronics and Communication Engineering"/>
 
 <br/><br/>
 
-<a href="https://git.io/typing-svg">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=700&size=30&duration=2600&pause=900&color=6F4A8E&center=true&vCenter=true&repeat=true&width=940&height=84&lines=Electronics+Engineer+%C2%B7+Software+Developer;FPGA+%C2%B7+Embedded+Systems+%C2%B7+Artificial+Intelligence;Designing+thoughtful+technology+across+hardware+and+software"
-    alt="Animated introduction"
-  />
-</a>
-
-<br/>
-
-<p align="center">
-  <b>Building intelligent systems, reliable software and refined digital experiences.</b>
-</p>
-
-<br/>
-
-<a href="https://shruthi-inti.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-Explore-8E5BB7?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/shruthiinti/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-70408F?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://github.com/IShruthii">
-  <img src="https://img.shields.io/badge/GitHub-Follow-4D2D63?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=shruthiinti@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Write_to_Me-C184C7?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Lora&weight=600&size=24&duration=2800&pause=1000&color=B03A5B&center=true&vCenter=true&width=800&height=50&lines=Embedded+Systems+%C2%B7+FPGA+Design+%C2%B7+VLSI;Electronics+Engineer+%C2%B7+Software+Developer" alt="Embedded Systems, FPGA Design, VLSI"/>
 
 <br/><br/>
 
-<a href="https://leetcode.com/u/ishruthii1/">
-  <img src="https://img.shields.io/badge/LeetCode-Profile-9B72CF?style=for-the-badge&logo=leetcode&logoColor=white"/>
-</a>
-<a href="https://www.hackerrank.com/profile/shruthiinte064">
-  <img src="https://img.shields.io/badge/HackerRank-Profile-A776C4?style=for-the-badge&logo=hackerrank&logoColor=white"/>
-</a>
+<a href="https://shruthi-inti.vercel.app"><img src="https://img.shields.io/badge/Portfolio-8C213D?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/shruthiinti/"><img src="https://img.shields.io/badge/LinkedIn-6B1830?style=for-the-badge" alt="LinkedIn"/></a>
+<a href="https://github.com/IShruthii"><img src="https://img.shields.io/badge/GitHub-4A0F21?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=shruthiinti@gmail.com"><img src="https://img.shields.io/badge/Email-9C7440?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://leetcode.com/u/ishruthii1/"><img src="https://img.shields.io/badge/LeetCode-6B1830?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
+<a href="https://www.hackerrank.com/profile/shruthiinte064"><img src="https://img.shields.io/badge/HackerRank-4A0F21?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/></a>
 
 </div>
 
-<br/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:4A0F21,60:8C213D,100:C9A06A" alt=""/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=7&color=0:F8F1FC,35:EADCF7,70:CFAEE8,100:8E5BB7"/>
+## About Me
 
-<div align="center">
+I am an **Electronics and Communication Engineering** undergraduate (Class of 2027) from Hyderabad, working where **digital hardware, intelligent systems and modern software** meet.
 
-## ✦ About Me
+My work ranges from FPGA-based acceleration and embedded AI to full-stack platforms and signal processing research. I am also interested in **satellite and space communication**.
 
-<p align="center">
-I am an Electronics and Communication Engineering student exploring the space where
-<b>digital hardware, intelligent systems and modern software</b> come together.
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:4A0F21,60:8C213D,100:C9A06A" alt=""/>
 
-<p align="center">
-My work ranges from FPGA-based acceleration and embedded AI to full-stack platforms,
-interactive web experiences and research-oriented signal processing systems.
-</p>
+## Technical Skills
 
-<p align="center">
-I care about building technology that is useful, technically sound and thoughtfully designed.
-</p>
+**Core Engineering**
 
-<br/>
+<img src="https://img.shields.io/badge/FPGA_Design-6B1830?style=flat-square" alt="FPGA_Design"/>
+<img src="https://img.shields.io/badge/VLSI-6B1830?style=flat-square" alt="VLSI"/>
+<img src="https://img.shields.io/badge/VHDL-6B1830?style=flat-square" alt="VHDL"/>
+<img src="https://img.shields.io/badge/Verilog-6B1830?style=flat-square" alt="Verilog"/>
+<img src="https://img.shields.io/badge/Embedded_Systems-6B1830?style=flat-square" alt="Embedded_Systems"/>
+<img src="https://img.shields.io/badge/DSP-6B1830?style=flat-square" alt="DSP"/>
+<img src="https://img.shields.io/badge/Xilinx_Vivado-6B1830?style=flat-square" alt="Xilinx_Vivado"/>
+<img src="https://img.shields.io/badge/Xilinx_Vitis-6B1830?style=flat-square" alt="Xilinx_Vitis"/>
+<img src="https://img.shields.io/badge/Raspberry_Pi-6B1830?style=flat-square" alt="Raspberry_Pi"/>
+<img src="https://img.shields.io/badge/Arduino-6B1830?style=flat-square" alt="Arduino"/>
 
-<img src="https://img.shields.io/badge/Hyderabad-India-F1E7F7?style=flat-square"/>
-<img src="https://img.shields.io/badge/B.Tech-ECE-E7D5F1?style=flat-square"/>
-<img src="https://img.shields.io/badge/Class_of-2027-D9BFE9?style=flat-square"/>
+**Software**
 
-</div>
+<img src="https://img.shields.io/badge/Java-8C213D?style=flat-square" alt="Java"/>
+<img src="https://img.shields.io/badge/Python-8C213D?style=flat-square" alt="Python"/>
+<img src="https://img.shields.io/badge/C-8C213D?style=flat-square" alt="C"/>
+<img src="https://img.shields.io/badge/JavaScript-8C213D?style=flat-square" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/MATLAB-8C213D?style=flat-square" alt="MATLAB"/>
+<img src="https://img.shields.io/badge/React.js-8C213D?style=flat-square" alt="React.js"/>
+<img src="https://img.shields.io/badge/Spring_Boot-8C213D?style=flat-square" alt="Spring_Boot"/>
+<img src="https://img.shields.io/badge/MySQL-8C213D?style=flat-square" alt="MySQL"/>
+<img src="https://img.shields.io/badge/REST_APIs-8C213D?style=flat-square" alt="REST_APIs"/>
 
-<br/>
+**Tools**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:F8F1FC,35:EADCF7,70:CFAEE8,100:8E5BB7"/>
+<img src="https://img.shields.io/badge/Git-9C7440?style=flat-square" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-9C7440?style=flat-square" alt="GitHub"/>
+<img src="https://img.shields.io/badge/Docker-9C7440?style=flat-square" alt="Docker"/>
+<img src="https://img.shields.io/badge/Vercel-9C7440?style=flat-square" alt="Vercel"/>
+<img src="https://img.shields.io/badge/Linux-9C7440?style=flat-square" alt="Linux"/>
 
-<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:4A0F21,60:8C213D,100:C9A06A" alt=""/>
 
-## ✦ Technology Landscape
+## Core Engineering Projects
 
 <table width="100%">
 <tr>
 <td width="50%" align="center" valign="top">
 
-### 💻 Software Systems
+### FPGA CNN Accelerator
 
-React.js · Spring Boot · JavaScript  
-Java · Python · C · MATLAB  
-MySQL · REST APIs  
-Git · GitHub · Docker · Vercel
-
-</td>
-
-<td width="50%" align="center" valign="top">
-
-### ⚡ Core Engineering
-
-FPGA Design · VHDL · Verilog  
-Embedded Systems · DSP  
-Xilinx Vivado · Xilinx Vitis  
-Raspberry Pi · Arduino
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=java,python,c,js,matlab,react,spring,mysql,html,css,tailwind,vite,git,github,vscode,vercel,docker,linux&perline=9&theme=light"/>
-
-</div>
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:F8F1FC,35:EADCF7,70:CFAEE8,100:8E5BB7"/>
-
-<div align="center">
-
-# ✦ Software Projects
-
-<table width="100%">
-<tr>
-<td width="50%" align="center" valign="top">
-
-### 🎭 Moodify
-
-An AI-powered mood platform designed for personalized conversations,
-recommendations and emotional tracking.
-
-**React.js · Spring Boot · MySQL · Gemini API**
-
-<a href="https://moodifyy-ebon.vercel.app">
-  <img src="https://img.shields.io/badge/View_Project-8E5BB7?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-</td>
-
-<td width="50%" align="center" valign="top">
-
-### 🏛️ SevaSetu Telangana
-
-A multilingual citizen-services platform that simplifies access to
-verified government information and assistance.
-
-**React.js · AI · OCR · Voice Assistance**
-
-<a href="https://sevasetu-seven.vercel.app/">
-  <img src="https://img.shields.io/badge/View_Project-70408F?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" align="center" valign="top">
-
-### 🏨 Aurelia Grand Hotel
-
-A premium hospitality experience with elegant layouts,
-responsive interaction and strong visual hierarchy.
-
-<a href="https://aurelia-grand-hotel-nine.vercel.app/">
-  <img src="https://img.shields.io/badge/Visit_Website-9B72CF?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-</td>
-
-<td width="50%" align="center" valign="top">
-
-### ✨ Web Experience Collection
-
-A collection of polished business websites built for beauty,
-hospitality, lifestyle and creative brands.
-
-<a href="https://anayaaa-salon.vercel.app/">
-  <img src="https://img.shields.io/badge/Anayaa-A776C4?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="https://aurum--cafe.vercel.app/">
-  <img src="https://img.shields.io/badge/Aurum-70408F?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="https://elevate---studio.vercel.app/">
-  <img src="https://img.shields.io/badge/Elevate-C184C7?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-</table>
-
-</div>
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:F8F1FC,35:EADCF7,70:CFAEE8,100:8E5BB7"/>
-
-<div align="center">
-
-# ✦ Core Engineering Projects
-
-<table width="100%">
-<tr>
-<td width="50%" align="center" valign="top">
-
-### 🩸 FPGA CNN Accelerator
-
-A hardware accelerator for leukemia-cell classification
-designed around FPGA-oriented CNN architecture.
+A hardware accelerator for leukemia-cell classification built around an FPGA-oriented CNN architecture.
 
 **Verilog · FPGA · CNN · RTL Design**
 
 </td>
-
 <td width="50%" align="center" valign="top">
 
-### 🎙️ Adaptive Noise Cancellation
+### Adaptive Noise Cancellation
 
-A speech-enhancement system built using adaptive filtering
-and digital signal-processing techniques.
+A speech-enhancement system using adaptive filtering and digital signal processing.
 
 **MATLAB · DSP · NLMS · FxLMS**
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" align="center" valign="top">
 
-### 🧠 Spiking U-Net
+### Spiking U-Net
 
-A neuromorphic speech-enhancement model using
-Spiking Neural Networks and event-driven computation.
+A neuromorphic speech-enhancement model using Spiking Neural Networks and event-driven computation.
 
 **Python · PyTorch · SNN · Signal Processing**
 
 </td>
-
 <td width="50%" align="center" valign="top">
 
-### 🤖 Anusandhan
+### Anusandhan
 
-A privacy-focused offline AI companion powered by
-Raspberry Pi, local models and speech interaction.
+A privacy-focused offline AI companion powered by Raspberry Pi, local models and speech interaction.
 
 **Python · Raspberry Pi · LLMs · Speech Recognition**
 
@@ -254,75 +109,75 @@ Raspberry Pi, local models and speech interaction.
 </tr>
 </table>
 
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:4A0F21,60:8C213D,100:C9A06A" alt=""/>
 
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:F8F1FC,35:EADCF7,70:CFAEE8,100:8E5BB7"/>
-
-<div align="center">
-
-## ✦ Highlights
+## Software Projects
 
 <table width="100%">
 <tr>
-<td width="33%" align="center">
+<td width="50%" align="center" valign="top">
 
-### 🥇 National Hackathon
+### Moodify
 
-First Prize at  
-**TECHSYNAPSE TECHBRIDGE**
+An AI-powered mood platform for personalized conversations, recommendations and emotional tracking.
 
-</td>
+**React.js · Spring Boot · MySQL · Gemini API**
 
-<td width="33%" align="center">
-
-### 🧾 Innovation
-
-Patent application filed for  
-an offline AI companion
+<a href="https://moodifyy-ebon.vercel.app"><img src="https://img.shields.io/badge/View_Project-8C213D?style=for-the-badge" alt="View Project"/></a>
 
 </td>
+<td width="50%" align="center" valign="top">
 
-<td width="33%" align="center">
+### SevaSetu Telangana
 
-### 🔬 Research
+A multilingual citizen-services platform that simplifies access to verified government information and assistance.
 
-Exploring Spiking Neural Networks,  
-signal processing and embedded AI
+**React.js · AI · OCR · Voice Assistance**
+
+<a href="https://sevasetu-seven.vercel.app/"><img src="https://img.shields.io/badge/View_Project-8C213D?style=for-the-badge" alt="View Project"/></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+
+### Aurelia Grand Hotel
+
+A premium hospitality website with elegant layouts, responsive interaction and strong visual hierarchy.
+
+<a href="https://aurelia-grand-hotel-nine.vercel.app/"><img src="https://img.shields.io/badge/Visit_Website-8C213D?style=for-the-badge" alt="Visit Website"/></a>
+
+</td>
+<td width="50%" align="center" valign="top">
+
+### Web Experience Collection
+
+Polished business websites for beauty, hospitality, lifestyle and creative brands.
+
+<a href="https://anayaaa-salon.vercel.app/"><img src="https://img.shields.io/badge/Anayaa-8C213D?style=for-the-badge" alt="Anayaa"/></a> <a href="https://aurum--cafe.vercel.app/"><img src="https://img.shields.io/badge/Aurum-6B1830?style=for-the-badge" alt="Aurum"/></a> <a href="https://elevate---studio.vercel.app/"><img src="https://img.shields.io/badge/Elevate-9C7440?style=for-the-badge" alt="Elevate"/></a>
 
 </td>
 </tr>
 </table>
 
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:4A0F21,60:8C213D,100:C9A06A" alt=""/>
 
-<br/>
+## Highlights
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:F8F1FC,35:EADCF7,70:CFAEE8,100:8E5BB7"/>
+- **National Hackathon:** First Prize at TECHSYNAPSE TECHBRIDGE
+- **Innovation:** Patent application filed for an offline AI companion
+- **Research:** Spiking Neural Networks, signal processing and embedded AI
 
-<div align="center">
-
-## ✦ Currently Exploring
+## Currently Exploring
 
 Agentic AI · Embedded AI · FPGA Acceleration · Full-Stack Systems · Cloud & DevOps
 
-<br/><br/>
+<div align="center">
 
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=shruthiinti@gmail.com">
-  <img src="https://img.shields.io/badge/Start_a_Conversation-C184C7?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/shruthiinti/">
-  <img src="https://img.shields.io/badge/Connect_on_LinkedIn-70408F?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://shruthi-inti.vercel.app">
-  <img src="https://img.shields.io/badge/Explore_My_Work-8E5BB7?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
+<br/>
 
-<br/><br/>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=shruthiinti@gmail.com"><img src="https://img.shields.io/badge/Start_a_Conversation-8C213D?style=for-the-badge&logo=gmail&logoColor=white" alt="Start a Conversation"/></a>
 
-> **“Designing intelligent systems where hardware, software and ideas come together.”**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:4A0F21,60:8C213D,100:C9A06A&section=footer" alt=""/>
 
 </div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:F8F1FC,45:DCC6EE,100:8E5BB7&section=footer"/>
